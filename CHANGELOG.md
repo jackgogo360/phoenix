@@ -1,5 +1,23 @@
 # Changelog
 
+## [23.3.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.2.0...arize-phoenix-v23.3.0) (2026-12-22)
+
+
+### Features
+
+* **evaluators:** add an Evaluations tab to project evaluator details ([#18707](https://github.com/Arize-ai/phoenix/issues/18707)) ([265213d](https://github.com/Arize-ai/phoenix/commit/265213de181ce4c164203953f9215a365805b9e6))
+* **evaluators:** guard, gate and describe inputs on dataset evaluator forms ([#18694](https://github.com/Arize-ai/phoenix/issues/18694)) ([b4facfd](https://github.com/Arize-ai/phoenix/commit/b4facfd9f85c3697dda9c480534b0776445f33cd))
+* **evaluators:** let PXI edit dataset decision and built-in evaluators ([#18696](https://github.com/Arize-ai/phoenix/issues/18696)) ([7ffed4d](https://github.com/Arize-ai/phoenix/commit/7ffed4d8b07b070d375c658db7f852f195552dbb))
+* **evaluators:** list a project evaluator's evaluations in GraphQL ([#18801](https://github.com/Arize-ai/phoenix/issues/18801)) ([3589cc8](https://github.com/Arize-ai/phoenix/commit/3589cc83f591ea2bd01c892aa716b89c54ba5474))
+
+
+### Bug Fixes
+
+* **client:** render Mustache prompts with Mustache libraries to match the server ([#18947](https://github.com/Arize-ai/phoenix/issues/18947)) ([9e6eb96](https://github.com/Arize-ai/phoenix/commit/9e6eb96fd8740310beb002e42e9f0c7739df9243))
+* **playground:** sync built-in model prices and model lists ([#19017](https://github.com/Arize-ai/phoenix/issues/19017)) ([ab69d29](https://github.com/Arize-ai/phoenix/commit/ab69d292440ad398423ad401d337291a1364b191))
+* **sandboxes:** reject sandbox URLs that contain a username or password ([#19034](https://github.com/Arize-ai/phoenix/issues/19034)) ([22a4528](https://github.com/Arize-ai/phoenix/commit/22a4528f77cb83f8390469662953eb8095bc4662))
+* **server:** reclaim uvicorn loggers in setup_logging after prior uvicorn.Config ([#18848](https://github.com/Arize-ai/phoenix/issues/18848)) ([92984c2](https://github.com/Arize-ai/phoenix/commit/92984c2c86c62aceb5a2b1c1a3bd6be720fc1e9c))
+
 ## [23.2.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-v23.1.0...arize-phoenix-v23.2.0) (2026-12-18)
 
 
